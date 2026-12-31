@@ -9,6 +9,7 @@
 <link rel="manifest" href="manifest.json">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+html{scroll-behavior:smooth}
 body{background:#030c0e;background-image:radial-gradient(circle at 50% 0%,rgba(16,185,129,.25),transparent 45%),radial-gradient(circle at 85% 30%,rgba(34,211,238,.18),transparent 50%),linear-gradient(180deg,#030c0e,#051519,#02090b);color:#f4f9fb;min-height:100vh;line-height:1.5}
 .wrap{max-width:900px;margin:0 auto;padding:15px}
 .hero{text-align:center;padding:22px 16px;background:rgba(8,26,31,.78);backdrop-filter:blur(16px);border:1px solid rgba(216,236,242,.18);border-radius:20px;box-shadow:0 14px 36px rgba(0,0,0,.55);margin-bottom:15px}
@@ -22,24 +23,25 @@ body{background:#030c0e;background-image:radial-gradient(circle at 50% 0%,rgba(1
 .reward h2{font-size:15px;font-weight:800;margin-bottom:2px}
 .reward p{font-size:12px;color:#ccfbf1}
 .r-badge{background:linear-gradient(135deg,#10b981,#22d3ee);color:#02130e;font-weight:800;font-size:11.5px;padding:8px 12px;border-radius:10px;white-space:nowrap}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:15px}
-.t-btn{padding:12px 8px;border-radius:13px;background:rgba(12,36,42,.62);border:1px solid rgba(216,236,242,.16);color:#9eb7c0;font-size:12.5px;font-weight:700;cursor:pointer}
-.t-btn.active{background:linear-gradient(135deg,rgba(16,185,129,.32),rgba(34,211,238,.25));border-color:#10b981;color:#fff;box-shadow:0 0 18px rgba(16,185,129,.28)}
-.box{background:rgba(8,26,31,.78);backdrop-filter:blur(18px);border:1px solid rgba(216,236,242,.18);border-radius:18px;padding:18px;margin-bottom:18px}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:15px;position:relative;z-index:10}
+.t-btn{padding:12px 8px;border-radius:13px;background:rgba(12,36,42,.75);border:1px solid rgba(216,236,242,.2);color:#9eb7c0;font-size:12.5px;font-weight:700;cursor:pointer;touch-action:manipulation}
+.t-btn.active{background:linear-gradient(135deg,rgba(16,185,129,.35),rgba(34,211,238,.28));border-color:#10b981;color:#fff;box-shadow:0 0 18px rgba(16,185,129,.3)}
+.box{background:rgba(8,26,31,.82);backdrop-filter:blur(18px);border:1px solid rgba(216,236,242,.18);border-radius:18px;padding:18px;margin-bottom:18px}
 .sec{display:none}.sec.active{display:block}
 .sec h2{font-size:16.5px;font-weight:800;margin-bottom:5px}
 .sec p{font-size:12.5px;color:#9eb7c0;margin-bottom:14px}
-input,textarea,select{width:100%;padding:13px 14px;margin-bottom:11px;border-radius:12px;background:rgba(3,12,15,.9);border:1px solid rgba(216,236,242,.18);color:#fff;font-size:13.5px;outline:none}
+input,textarea,select{width:100%;padding:13px 14px;margin-bottom:11px;border-radius:12px;background:rgba(3,12,15,.92);border:1px solid rgba(216,236,242,.18);color:#fff;font-size:13.5px;outline:none}
 input:focus,textarea:focus,select:focus{border-color:#22d3ee}
 .go-btn{width:100%;padding:13px;border:none;border-radius:12px;background:linear-gradient(135deg,#10b981,#06b6d4);color:#02140f;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(16,185,129,.35)}
-.out{margin-top:14px;padding:14px;border-radius:12px;background:rgba(4,16,20,.92);border:1px solid rgba(16,185,129,.4);font-size:13px;color:#e2f5f8;white-space:pre-wrap;display:none}
-.cp-btn{margin-top:10px;padding:7px 13px;border-radius:9px;background:rgba(34,211,238,.18);border:1px solid rgba(34,211,238,.45);color:#a5f3fc;font-size:12px;font-weight:700;cursor:pointer}
+.out{margin-top:14px;padding:14px;border-radius:12px;background:rgba(4,16,20,.95);border:1px solid rgba(16,185,129,.45);font-size:13px;color:#e2f5f8;white-space:pre-wrap;display:none;line-height:1.6}
+.cp-btn{margin-top:10px;padding:8px 14px;border-radius:9px;background:rgba(34,211,238,.18);border:1px solid rgba(34,211,238,.45);color:#a5f3fc;font-size:12px;font-weight:700;cursor:pointer;display:inline-block}
 .m-title{font-size:14.5px;font-weight:800;margin:16px 0 10px;color:#e0f2fe}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px;margin-bottom:20px}
-.card{padding:13px;border-radius:13px;background:rgba(12,36,42,.6);border:1px solid rgba(216,236,242,.16);cursor:pointer;transition:transform .15s ease,border-color .15s ease}
-.card:hover,.card:active{border-color:#10b981;background:rgba(16,185,129,.18);transform:scale(0.98)}
+.card{padding:13px;border-radius:13px;background:rgba(12,36,42,.65);border:1px solid rgba(216,236,242,.16);cursor:pointer;transition:transform .15s ease,border-color .15s ease}
+.card:hover,.card:active{border-color:#10b981;background:rgba(16,185,129,.2);transform:scale(0.98)}
 .card h4{font-size:12.5px;font-weight:700;margin-bottom:3px}
 .card p{font-size:11px;color:#9eb7c0}
+.ad-slot{margin:14px 0;padding:10px;border-radius:12px;background:rgba(6,22,26,.6);border:1px dashed rgba(52,211,153,.28);text-align:center;min-height:60px}
 .agency{padding:22px 18px;border-radius:20px;background:linear-gradient(145deg,rgba(6,36,30,.92),rgba(8,28,42,.95));border:1px solid rgba(16,185,129,.55);text-align:center;margin-bottom:18px}
 .pill{display:inline-block;padding:4px 11px;border-radius:99px;background:rgba(16,185,129,.18);border:1px solid rgba(16,185,129,.45);color:#6ee7b7;font-size:10.5px;font-weight:700;text-transform:uppercase;margin-bottom:9px}
 .agency h2{font-size:19px;font-weight:800;margin-bottom:8px}
@@ -67,10 +69,10 @@ footer{text-align:center;padding:16px 10px 24px;font-size:11.5px;color:#9eb7c0;b
     <span class="r-badge">Claim Free &rarr;</span>
   </a>
 
-  <div class="tabs">
-    <button type="button" class="t-btn active" onclick="tab('ai',this)">🤖 AI Assistant</button>
-    <button type="button" class="t-btn" onclick="tab('audit',this)">🔍 SEO Audit</button>
-    <button type="button" class="t-btn" onclick="tab('meta',this)">⚡ Meta &amp; Keywords</button>
+  <div class="tabs" id="mainTabs">
+    <button type="button" id="btn-ai" class="t-btn active" onclick="tab('ai',this)">🤖 AI Assistant</button>
+    <button type="button" id="btn-audit" class="t-btn" onclick="tab('audit',this)">🔍 SEO Audit</button>
+    <button type="button" id="btn-meta" class="t-btn" onclick="tab('meta',this)">⚡ Meta &amp; Keywords</button>
   </div>
 
   <main class="box" id="toolWorkspace">
@@ -109,8 +111,6 @@ footer{text-align:center;padding:16px 10px 24px;font-size:11.5px;color:#9eb7c0;b
 
   <h3 class="m-title">💎 15+ Free AI &amp; SEO Growth Utilities (1-Click)</h3>
   <div class="grid">
-    <div class="card" onclick="qFill('blog','Semantic SEO Content Plan')"><h4>🧠 Semantic Topic Map</h4><p>Entity content clusters</p></div>
-    <div class="card" onclick="qFill('local','Google Business Profile #1')"><h4>📍 Map Pack Booster</h4><p>Local map ranking steps</p></div>
-    <div class="card" onclick="qFill('pitch','Website Redesign & SEO Offer')"><h4>🤝 Client Pitch Builder</h4><p>Close UK &amp; USA leads</p></div>
-    <div class="card" onclick="qFill('social','Agency Authority Post')"><h4>📈 Authority Post</h4><p>Organic reach no ads</p></div>
-    <div class="card" onclick="qFill('blog','Google FAQ Schema Answers')"><h4>❓ FAQ Schema Ideas</h4><p>Rich snippet answers</p></div>
+    <div class="card" onclick="qFill('ai','blog','Semantic SEO Content Plan')"><h4>🧠 Semantic Topic Map</h4><p>Entity content clusters</p></div>
+    <div class="card" onclick="qFill('ai','local','Google Business Profile #1')"><h4>📍 Map Pack Booster</h4><p>Local map ranking steps</p></div>
+    <div class="card" onclick="qFill('ai','pitch','Website Redesign & SEO Offer')"><h4>🤝 Client Pitch Builder</h4><p>Close UK &amp; USA leads</p></div>
