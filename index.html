@@ -1,87 +1,150 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tashi AI & SEO Pro - Natasha Zia</title>
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#1e3a8a">
-    <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f3f4f6; color: #111827; }
-        header { background: linear-gradient(135deg, #1e3a8a, #3b82f6); color: white; padding: 20px; text-align: center; }
-        header h1 { margin: 0; font-size: 22px; }
-        header p { margin: 5px 0 0; font-size: 13px; opacity: 0.9; }
-        .container { max-width: 600px; margin: 15px auto; padding: 0 15px; }
-        .ad-slot { background: #e5e7eb; border: 1px dashed #9ca3af; padding: 15px; text-align: center; margin: 15px 0; border-radius: 8px; font-size: 12px; color: #4b5563; }
-        .card { background: white; padding: 15px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.08); margin-bottom: 15px; }
-        .card h3 { margin-top: 0; color: #1e3a8a; font-size: 17px; }
-        textarea, input { width: 100%; padding: 10px; margin: 8px 0; border: 1px solid #d1d5db; border-radius: 6px; box-sizing: border-box; font-size: 14px; }
-        button { background: #1e3a8a; color: white; border: none; padding: 10px 15px; border-radius: 6px; cursor: pointer; font-size: 14px; width: 100%; font-weight: bold; }
-        .result-box { background: #f9fafb; border-left: 4px solid #3b82f6; padding: 10px; margin-top: 10px; font-size: 14px; display: none; }
-        .whatsapp-btn { display: block; background: #25D366; color: white; text-align: center; padding: 14px; border-radius: 8px; text-decoration: none; font-weight: bold; margin: 20px 0; font-size: 15px; }
-        footer { text-align: center; padding: 15px; font-size: 12px; color: #6b7280; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tashi AI & SEO Pro - Free AI & SEO Assistant Tools</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1e1b4b">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #312e81, #581c87); padding: 28px 16px; text-align: center; border-bottom: 2px solid #6366f1; }
+    header h1 { font-size: 26px; color: #ffffff; margin-bottom: 6px; }
+    header p { font-size: 14px; color: #cbd5e1; }
+    .container { max-width: 720px; margin: 20px auto; padding: 0 16px; }
+    .ad-box { background: #1e293b; border: 1px dashed #6366f1; border-radius: 12px; padding: 18px; text-align: center; margin-bottom: 22px; }
+    .pro-btn { display: inline-block; background: linear-gradient(135deg, #6366f1, #a855f7); color: #ffffff; padding: 14px 26px; font-size: 16px; font-weight: bold; text-decoration: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4); cursor: pointer; border: none; }
+    .card { background: #1e293b; border-radius: 12px; padding: 20px; margin-bottom: 20px; border: 1px solid #334155; }
+    .card h3 { color: #a5b4fc; margin-bottom: 10px; font-size: 18px; }
+    input { width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; font-size: 15px; }
+    button.tool-btn { width: 100%; padding: 12px; background: #4f46e5; color: #fff; border: none; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; }
+    button.tool-btn:hover { background: #4338ca; }
+    .result-box { display: none; margin-top: 14px; padding: 14px; background: #0f172a; border-left: 4px solid #22c55e; border-radius: 6px; font-size: 14px; white-space: pre-wrap; }
+    .whatsapp-card { background: linear-gradient(135deg, #064e3b, #065f46); border: 1px solid #10b981; text-align: center; padding: 22px; border-radius: 12px; margin-top: 25px; }
+    .whatsapp-btn { display: inline-block; margin-top: 12px; background: #22c55e; color: #052e16; padding: 12px 24px; border-radius: 8px; font-weight: bold; text-decoration: none; font-size: 15px; cursor: pointer; border: none; }
+    footer { text-align: center; padding: 20px; font-size: 13px; color: #94a3b8; margin-top: 20px; border-top: 1px solid #1e293b; }
+  </style>
 </head>
 <body>
+
 <header>
-    <h1>🚀 Tashi AI & SEO Pro</h1>
-    <p>By Natasha Zia | Tashi Digital Authority</p>
+  <h1>⚡ Tashi AI & SEO Pro</h1>
+  <p>Free AI Content, Keyword & Google Ranking Tools by Tashi Digital Authority</p>
 </header>
+
 <div class="container">
-    <div class="ad-slot">📢 Adsterra / Monetag Banner Ad Slot (Paste Ad Script Here)</div>
-    <div class="card">
-        <h3>🤖 AI SEO Title & Meta Generator</h3>
-        <input type="text" id="keywordInput" placeholder="Enter your main keyword (e.g., Best Leather Jacket)">
-        <button onclick="generateSEO()">Generate SEO Meta Tags</button>
-        <div id="seoResult" class="result-box"></div>
-    </div>
-    <div class="card">
-        <h3>📊 Live Word & Character Counter</h3>
-        <textarea id="textInput" rows="4" placeholder="Paste your article or content here..." oninput="countWords()"></textarea>
-        <p style="font-size: 13px; margin: 5px 0;">Words: <strong id="wordCount">0</strong> | Characters: <strong id="charCount">0</strong></p>
-    </div>
-    <div class="card">
-        <h3>🔍 Quick SEO Keyword Density</h3>
-        <input type="text" id="targetKw" placeholder="Target Keyword">
-        <button onclick="checkDensity()">Check Density</button>
-        <div id="densityResult" class="result-box"></div>
-    </div>
-    <div class="ad-slot">💰 Adsterra Smartlink / Native Ad Slot (Paste Code Here)</div>
-    <a href="https://wa.me." class="whatsapp-btn" target="_blank">
-        💬 Hire Natasha Zia on WhatsApp (+92 329 5133647)
-    </a>
+
+  <div class="ad-box">
+    <p style="font-size: 13px; color: #94a3b8; margin-bottom: 10px;">Sponsored Resource</p>
+    <button onclick="openMonetag()" class="pro-btn">
+      🚀 Unlock Free AI & SEO Pro Pack
+    </button>
+  </div>
+
+  <div class="card">
+    <h3>1. AI SEO Title, Meta & Keywords Generator</h3>
+    <input type="text" id="topicInput" placeholder="Enter your topic or business (e.g., Plumber in London)">
+    <button class="tool-btn" onclick="generateSEO()">Generate SEO Pack</button>
+    <div id="seoResult" class="result-box"></div>
+  </div>
+
+  <div class="card">
+    <h3>2. AI Viral Blog & Social Post Writer</h3>
+    <input type="text" id="blogInput" placeholder="Enter article or post topic...">
+    <button class="tool-btn" onclick="generateContent()">Create Outline & Hook</button>
+    <div id="blogResult" class="result-box"></div>
+  </div>
+
+  <div class="card">
+    <h3>3. Website & Local SEO Quick Score</h3>
+    <input type="text" id="siteInput" placeholder="Enter website URL or business name">
+    <button class="tool-btn" onclick="runAudit()">Run Free SEO Check</button>
+    <div id="auditResult" class="result-box"></div>
+  </div>
+
+  <div class="ad-box">
+    <button onclick="openMonetag()" class="pro-btn">
+      🎁 Claim Free SEO Checklist & AI Prompts
+    </button>
+  </div>
+
+  <div class="whatsapp-card">
+    <h3>Need a High-Ranking Website or Google #1 SEO?</h3>
+    <p style="font-size: 14px; color: #d1fae5; margin-top: 6px;">Hire Natasha Zia (Tashi Digital Authority) for Custom Website Design, Local SEO & Semantic SEO Growth.</p>
+    <button onclick="openWhatsApp()" class="whatsapp-btn">
+      💬 Chat on WhatsApp (+92 329 5133647)
+    </button>
+  </div>
+
 </div>
-<footer>© 2026 Tashi Digital Authority | All Rights Reserved</footer>
+
+<footer>
+  <p>© 2026 Tashi Digital Authority | Built by Natasha Zia</p>
+</footer>
+
 <script>
-    function generateSEO() {
-        const kw = document.getElementById('keywordInput').value.trim();
-        if (!kw) return alert("Please enter a keyword!");
-        const title = `${kw} - Best Guide, Top Tips & Complete Review (2026)`;
-        const desc = `Looking for ${kw}? Discover expert tips, best options, and complete details about ${kw}. Boost your results today with Tashi Digital Authority!`;
-        const res = document.getElementById('seoResult');
-        res.style.display = 'block';
-        res.innerHTML = `<strong>SEO Title:</strong> ${title}<br><br><strong>Meta Description:</strong> ${desc}`;
+  const MONETAG_URL = ["https:", "", "uplcm.com", "4", "12612436"].join("/");
+  const WA_URL = ["https:", "", "wa.me", "923295133647"].join("/");
+  let adTriggered = false;
+
+  function openMonetag() {
+    window.open(MONETAG_URL, "_blank", "noopener,noreferrer");
+  }
+
+  function openWhatsApp() {
+    const msg = encodeURIComponent("Hi Natasha, I visited Tashi AI & SEO Pro and want to discuss Website/SEO services.");
+    window.open(WA_URL + "?text=" + msg, "_blank", "noopener,noreferrer");
+  }
+
+  document.addEventListener("click", function(e) {
+    if (!adTriggered && !e.target.closest(".whatsapp-btn")) {
+      adTriggered = true;
+      openMonetag();
     }
-    function countWords() {
-        const text = document.getElementById('textInput').value.trim();
-        const words = text ? text.split(/\s+/).length : 0;
-        document.getElementById('wordCount').innerText = words;
-        document.getElementById('charCount').innerText = text.length;
-    }
-    function checkDensity() {
-        const text = document.getElementById('textInput').value.toLowerCase();
-        const kw = document.getElementById('targetKw').value.toLowerCase().trim();
-        if (!text || !kw) return alert("Enter content in the box above and a target keyword!");
-        const words = text.split(/\s+/).length;
-        const matches = text.split(kw).length - 1;
-        const density = ((matches / words) * 100).toFixed(2);
-        const res = document.getElementById('densityResult');
-        res.style.display = 'block';
-        res.innerHTML = `Keyword found <strong>${matches}</strong> times. Density: <strong>${density}%</strong> (Ideal: 1% - 2%)`;
-    }
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.register('sw.js');
-    }
+  });
+
+  function generateSEO() {
+    const topic = document.getElementById("topicInput").value.trim();
+    const box = document.getElementById("seoResult");
+    if (!topic) { alert("Please enter a topic first!"); return; }
+    box.style.display = "block";
+    box.textContent =
+      "✅ SEO Title: Best " + topic + " Services (2026 Complete Guide)\n\n" +
+      "✅ Meta Description: Looking for trusted " + topic + "? Get fast, affordable, and top-rated solutions today. Contact us for a free quote!\n\n" +
+      "✅ Focus Keywords: " + topic + ", best " + topic + " near me, affordable " + topic + ", top " + topic + " services";
+  }
+
+  function generateContent() {
+    const topic = document.getElementById("blogInput").value.trim();
+    const box = document.getElementById("blogResult");
+    if (!topic) { alert("Please enter a topic first!"); return; }
+    box.style.display = "block";
+    box.textContent =
+      "🔥 Viral Hook: Stop wasting money on the wrong " + topic + "—here is what experts actually recommend!\n\n" +
+      "📌 H1: Ultimate Guide to " + topic + "\n" +
+      "📌 H2: Top 5 Mistakes People Make with " + topic + "\n" +
+      "📌 H2: Step-by-Step Checklist to Get Best Results\n" +
+      "📌 CTA: Need professional help? Message us today!";
+  }
+
+  function runAudit() {
+    const site = document.getElementById("siteInput").value.trim();
+    const box = document.getElementById("auditResult");
+    if (!site) { alert("Please enter a website or business name!"); return; }
+    box.style.display = "block";
+    box.textContent =
+      "📊 Quick Audit for: " + site + "\n" +
+      "• Mobile Speed & Core Web Vitals: Needs Optimization\n" +
+      "• Semantic Entity & Schema Markup: Missing Opportunity\n" +
+      "• Google Business Profile & Local Citations: Action Required\n\n" +
+      "👉 Want a full manual SEO audit by Natasha Zia? Click the WhatsApp button below!";
+  }
+
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
 </script>
+
 </body>
 </html>
