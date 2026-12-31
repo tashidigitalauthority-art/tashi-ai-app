@@ -4,9 +4,9 @@
   "start_url": "/tashi-ai-app/",
   "scope": "/tashi-ai-app/",
   "display": "standalone",
-  "background_color": "#0f172a",
-  "theme_color": "#1e1b4b",
-  "description": "Free All-In-One AI & SEO Tools App by Natasha Zia",
+  "background_color": "#030c0e",
+  "theme_color": "#030c0e",
+  "description": "Free All-In-One AI Assistant & 15+ SEO Growth Tools by Tashi Digital Authority",
   "icons": [
     {
       "src": "launchericon-192x192.png",
