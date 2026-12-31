@@ -1,0 +1,16 @@
+{
+  "name": "Tashi AI & SEO Pro",
+  "short_name": "Tashi SEO",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a",
+  "description": "Free All-in-One AI & SEO Assistant by Natasha Zia (Tashi Digital Authority)",
+  "icons": [
+    {
+      "src": "https://flaticon.com",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
