@@ -9,13 +9,13 @@
   "description": "Free All-In-One AI & SEO Tools App by Natasha Zia",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "launchericon-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://flaticon.com",
+      "src": "launchericon-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
