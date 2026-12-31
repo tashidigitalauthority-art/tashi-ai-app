@@ -1,150 +1,120 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Tashi AI & SEO Pro - Free AI & SEO Assistant Tools</title>
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#1e1b4b">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #0f172a; color: #f8fafc; line-height: 1.6; }
-    header { background: linear-gradient(135deg, #312e81, #581c87); padding: 28px 16px; text-align: center; border-bottom: 2px solid #6366f1; }
-    header h1 { font-size: 26px; color: #ffffff; margin-bottom: 6px; }
-    header p { font-size: 14px; color: #cbd5e1; }
-    .container { max-width: 720px; margin: 20px auto; padding: 0 16px; }
-    .ad-box { background: #1e293b; border: 1px dashed #6366f1; border-radius: 12px; padding: 18px; text-align: center; margin-bottom: 22px; }
-    .pro-btn { display: inline-block; background: linear-gradient(135deg, #6366f1, #a855f7); color: #ffffff; padding: 14px 26px; font-size: 16px; font-weight: bold; text-decoration: none; border-radius: 8px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4); cursor: pointer; border: none; }
-    .card { background: #1e293b; border-radius: 12px; padding: 20px; margin-bottom: 20px; border: 1px solid #334155; }
-    .card h3 { color: #a5b4fc; margin-bottom: 10px; font-size: 18px; }
-    input { width: 100%; padding: 12px; margin-bottom: 12px; border-radius: 8px; border: 1px solid #475569; background: #0f172a; color: #f8fafc; font-size: 15px; }
-    button.tool-btn { width: 100%; padding: 12px; background: #4f46e5; color: #fff; border: none; border-radius: 8px; font-size: 15px; font-weight: bold; cursor: pointer; }
-    button.tool-btn:hover { background: #4338ca; }
-    .result-box { display: none; margin-top: 14px; padding: 14px; background: #0f172a; border-left: 4px solid #22c55e; border-radius: 6px; font-size: 14px; white-space: pre-wrap; }
-    .whatsapp-card { background: linear-gradient(135deg, #064e3b, #065f46); border: 1px solid #10b981; text-align: center; padding: 22px; border-radius: 12px; margin-top: 25px; }
-    .whatsapp-btn { display: inline-block; margin-top: 12px; background: #22c55e; color: #052e16; padding: 12px 24px; border-radius: 8px; font-weight: bold; text-decoration: none; font-size: 15px; cursor: pointer; border: none; }
-    footer { text-align: center; padding: 20px; font-size: 13px; color: #94a3b8; margin-top: 20px; border-top: 1px solid #1e293b; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tashi AI & SEO Pro | Free AI Assistant & 15+ SEO Growth Tools</title>
+<meta name="description" content="Next-Gen Free AI Assistant & 15+ SEO Growth Tools by Natasha Zia (Tashi Digital Authority). Global Edition: UK, USA, GCC & Asia.">
+<meta name="theme-color" content="#030c0e">
+<link rel="manifest" href="manifest.json">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+body{background:#030c0e;background-image:radial-gradient(circle at 50% 0%,rgba(16,185,129,.25),transparent 45%),radial-gradient(circle at 85% 30%,rgba(34,211,238,.18),transparent 50%),linear-gradient(180deg,#030c0e,#051519,#02090b);color:#f4f9fb;min-height:100vh;line-height:1.5}
+.wrap{max-width:900px;margin:0 auto;padding:15px}
+.hero{text-align:center;padding:22px 16px;background:rgba(8,26,31,.78);backdrop-filter:blur(16px);border:1px solid rgba(216,236,242,.18);border-radius:20px;box-shadow:0 14px 36px rgba(0,0,0,.55);margin-bottom:15px}
+.crest{width:54px;height:54px;margin:0 auto 10px;border-radius:15px;background:linear-gradient(145deg,rgba(16,185,129,.28),rgba(34,211,238,.22));border:1.5px solid rgba(110,231,183,.55);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:19px;color:#a7f3d0;box-shadow:0 0 24px rgba(16,185,129,.4)}
+.auth{font-size:10.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#22d3ee;margin-bottom:5px}
+.hero h1{font-size:26px;font-weight:800;background:linear-gradient(180deg,#fff,#d1fae5 65%,#a5f3fc);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:5px}
+.sub{font-size:13px;color:#cbd5e1;margin-bottom:11px}
+.ribbon{display:inline-block;padding:5px 13px;border-radius:99px;background:rgba(16,185,129,.14);border:1px solid rgba(16,185,129,.38);font-size:10.5px;font-weight:700;color:#a7f3d0;letter-spacing:.7px;margin-bottom:12px}
+.inst-btn{background:linear-gradient(135deg,rgba(16,185,129,.25),rgba(34,211,238,.25));border:1px solid rgba(16,185,129,.5);color:#ecfdf5;padding:8px 16px;border-radius:11px;font-size:12px;font-weight:700;cursor:pointer}
+.reward{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;margin-bottom:16px;border-radius:16px;background:linear-gradient(135deg,rgba(16,185,129,.25),rgba(14,116,144,.3),rgba(59,130,246,.22));border:1px solid rgba(52,211,153,.5);text-decoration:none;color:#fff}
+.reward h2{font-size:15px;font-weight:800;margin-bottom:2px}
+.reward p{font-size:12px;color:#ccfbf1}
+.r-badge{background:linear-gradient(135deg,#10b981,#22d3ee);color:#02130e;font-weight:800;font-size:11.5px;padding:8px 12px;border-radius:10px;white-space:nowrap}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:15px}
+.t-btn{padding:12px 8px;border-radius:13px;background:rgba(12,36,42,.62);border:1px solid rgba(216,236,242,.16);color:#9eb7c0;font-size:12.5px;font-weight:700;cursor:pointer}
+.t-btn.active{background:linear-gradient(135deg,rgba(16,185,129,.32),rgba(34,211,238,.25));border-color:#10b981;color:#fff;box-shadow:0 0 18px rgba(16,185,129,.28)}
+.box{background:rgba(8,26,31,.78);backdrop-filter:blur(18px);border:1px solid rgba(216,236,242,.18);border-radius:18px;padding:18px;margin-bottom:18px}
+.sec{display:none}.sec.active{display:block}
+.sec h2{font-size:16.5px;font-weight:800;margin-bottom:5px}
+.sec p{font-size:12.5px;color:#9eb7c0;margin-bottom:14px}
+input,textarea,select{width:100%;padding:13px 14px;margin-bottom:11px;border-radius:12px;background:rgba(3,12,15,.9);border:1px solid rgba(216,236,242,.18);color:#fff;font-size:13.5px;outline:none}
+input:focus,textarea:focus,select:focus{border-color:#22d3ee}
+.go-btn{width:100%;padding:13px;border:none;border-radius:12px;background:linear-gradient(135deg,#10b981,#06b6d4);color:#02140f;font-size:14px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px rgba(16,185,129,.35)}
+.out{margin-top:14px;padding:14px;border-radius:12px;background:rgba(4,16,20,.92);border:1px solid rgba(16,185,129,.4);font-size:13px;color:#e2f5f8;white-space:pre-wrap;display:none}
+.cp-btn{margin-top:10px;padding:7px 13px;border-radius:9px;background:rgba(34,211,238,.18);border:1px solid rgba(34,211,238,.45);color:#a5f3fc;font-size:12px;font-weight:700;cursor:pointer}
+.m-title{font-size:14.5px;font-weight:800;margin:16px 0 10px;color:#e0f2fe}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:9px;margin-bottom:20px}
+.card{padding:13px;border-radius:13px;background:rgba(12,36,42,.6);border:1px solid rgba(216,236,242,.16);cursor:pointer}
+.card:hover{border-color:#10b981;background:rgba(16,185,129,.15)}
+.card h4{font-size:12.5px;font-weight:700;margin-bottom:3px}
+.card p{font-size:11px;color:#9eb7c0}
+.agency{padding:22px 18px;border-radius:20px;background:linear-gradient(145deg,rgba(6,36,30,.92),rgba(8,28,42,.95));border:1px solid rgba(16,185,129,.55);text-align:center;margin-bottom:18px}
+.pill{display:inline-block;padding:4px 11px;border-radius:99px;background:rgba(16,185,129,.18);border:1px solid rgba(16,185,129,.45);color:#6ee7b7;font-size:10.5px;font-weight:700;text-transform:uppercase;margin-bottom:9px}
+.agency h2{font-size:19px;font-weight:800;margin-bottom:8px}
+.agency p{font-size:13px;color:#cbd5e1;margin:0 auto 16px;max-width:560px}
+.wa-btn{display:inline-block;width:100%;max-width:360px;padding:14px 18px;border-radius:14px;background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;font-size:14.5px;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(37,211,102,.4)}
+footer{text-align:center;padding:16px 10px 24px;font-size:11.5px;color:#9eb7c0;border-top:1px solid rgba(255,255,255,.08)}
+</style>
 </head>
 <body>
+<div class="wrap">
+  <header class="hero">
+    <div class="crest">TD</div>
+    <div class="auth">Tashi Digital Authority</div>
+    <h1>Tashi AI &amp; SEO Pro</h1>
+    <p class="sub">Next-Gen Free AI Assistant &amp; 15+ SEO Growth Tools</p>
+    <div class="ribbon">&#9733; GLOBAL EDITION &bull; UK &bull; USA &bull; GCC &bull; ASIA &#9733;</div><br>
+    <button class="inst-btn" onclick="installPWA()">&#11015; Install App (Web &amp; APK)</button>
+  </header>
 
-<header>
-  <h1>⚡ Tashi AI & SEO Pro</h1>
-  <p>Free AI Content, Keyword & Google Ranking Tools by Tashi Digital Authority</p>
-</header>
+  <a href="https://wa.me!" target="_blank" class="reward">
+    <div>
+      <h2>&#127873; Claim Free SEO Checklist &amp; AI Prompts</h2>
+      <p>Unlock our 2026 Google #1 Semantic SEO Blueprint &amp; AI prompts.</p>
+    </div>
+    <span class="r-badge">Claim Free &rarr;</span>
+  </a>
 
-<div class="container">
-
-  <div class="ad-box">
-    <p style="font-size: 13px; color: #94a3b8; margin-bottom: 10px;">Sponsored Resource</p>
-    <button onclick="openMonetag()" class="pro-btn">
-      🚀 Unlock Free AI & SEO Pro Pack
-    </button>
+  <div class="tabs">
+    <button class="t-btn active" onclick="tab('ai',this)">&#129302; AI Assistant</button>
+    <button class="t-btn" onclick="tab('audit',this)">&#128269; SEO Audit</button>
+    <button class="t-btn" onclick="tab('meta',this)">&#9889; Meta &amp; Keywords</button>
   </div>
 
-  <div class="card">
-    <h3>1. AI SEO Title, Meta & Keywords Generator</h3>
-    <input type="text" id="topicInput" placeholder="Enter your topic or business (e.g., Plumber in London)">
-    <button class="tool-btn" onclick="generateSEO()">Generate SEO Pack</button>
-    <div id="seoResult" class="result-box"></div>
+  <main class="box">
+    <section id="ai" class="sec active">
+      <h2>Free AI Chat &amp; SEO Content Assistant</h2>
+      <p>Generate semantic blog outlines, client pitches, viral posts, or local SEO plans &mdash; 100% free.</p>
+      <select id="aiType">
+        <option value="blog">SEO Blog Outline &amp; Semantic Topics</option>
+        <option value="pitch">High-Converting Client Outreach Message</option>
+        <option value="social">Viral LinkedIn / Facebook Authority Post</option>
+        <option value="local">Local Business Google Map Pack Strategy</option>
+      </select>
+      <textarea id="aiIn" rows="3" placeholder="Enter business niche, topic, or city (e.g., Dental Clinic London)..."></textarea>
+      <button class="go-btn" onclick="runAI()">&#10024; Generate AI Strategy Now</button>
+      <div class="out" id="aiOut"></div>
+    </section>
+
+    <section id="audit" class="sec">
+      <h2>Instant Website SEO Audit</h2>
+      <p>Analyze any website URL for Google ranking readiness &amp; Semantic SEO gaps.</p>
+      <input type="text" id="aUrl" placeholder="Enter website URL (e.g., https://example.co.uk)">
+      <input type="text" id="aNiche" placeholder="Primary service &amp; location (e.g., Plumber in Manchester)">
+      <button class="go-btn" onclick="runAudit()">&#128640; Run Instant SEO Audit</button>
+      <div class="out" id="auditOut"></div>
+    </section>
+
+    <section id="meta" class="sec">
+      <h2>Keyword &amp; Meta Tag Generator</h2>
+      <p>Generate high-CTR Google meta titles, descriptions, and long-tail keywords instantly.</p>
+      <input type="text" id="mKw" placeholder="Enter main keyword (e.g., Custom Leather Jackets USA)">
+      <input type="text" id="mBr" placeholder="Brand or Business Name (optional)">
+      <button class="go-btn" onclick="runMeta()">&#9889; Generate SEO Tags &amp; Keywords</button>
+      <div class="out" id="metaOut"></div>
+    </section>
+  </main>
+
+  <h3 class="m-title">&#128142; 15+ Free AI &amp; SEO Growth Utilities (1-Click)</h3>
+  <div class="grid">
+    <div class="card" onclick="qFill('blog','Semantic SEO Content Plan')"><h4>&#129504; Semantic Topic Map</h4><p>Entity content clusters</p></div>
+    <div class="card" onclick="qFill('local','Google Business Profile #1')"><h4>&#128205; Map Pack Booster</h4><p>Local map ranking steps</p></div>
+    <div class="card" onclick="qFill('pitch','Website Redesign & SEO Offer')"><h4>&#129309; Client Pitch Builder</h4><p>Close UK &amp; USA leads</p></div>
+    <div class="card" onclick="qFill('social','Agency Authority Post')"><h4>&#128200; Authority Post</h4><p>Organic reach no ads</p></div>
+    <div class="card" onclick="qFill('blog','Google FAQ Schema Answers')"><h4>&#10067; FAQ Schema Ideas</h4><p>Rich snippet answers</p></div>
+    <div class="card" onclick="qFill('pitch','E-commerce Store SEO Growth')"><h4>&#128722; Store Growth Audit</h4><p>Boost online sales</p></div>
   </div>
 
-  <div class="card">
-    <h3>2. AI Viral Blog & Social Post Writer</h3>
-    <input type="text" id="blogInput" placeholder="Enter article or post topic...">
-    <button class="tool-btn" onclick="generateContent()">Create Outline & Hook</button>
-    <div id="blogResult" class="result-box"></div>
-  </div>
-
-  <div class="card">
-    <h3>3. Website & Local SEO Quick Score</h3>
-    <input type="text" id="siteInput" placeholder="Enter website URL or business name">
-    <button class="tool-btn" onclick="runAudit()">Run Free SEO Check</button>
-    <div id="auditResult" class="result-box"></div>
-  </div>
-
-  <div class="ad-box">
-    <button onclick="openMonetag()" class="pro-btn">
-      🎁 Claim Free SEO Checklist & AI Prompts
-    </button>
-  </div>
-
-  <div class="whatsapp-card">
-    <h3>Need a High-Ranking Website or Google #1 SEO?</h3>
-    <p style="font-size: 14px; color: #d1fae5; margin-top: 6px;">Hire Natasha Zia (Tashi Digital Authority) for Custom Website Design, Local SEO & Semantic SEO Growth.</p>
-    <button onclick="openWhatsApp()" class="whatsapp-btn">
-      💬 Chat on WhatsApp (+92 329 5133647)
-    </button>
-  </div>
-
-</div>
-
-<footer>
-  <p>© 2026 Tashi Digital Authority | Built by Natasha Zia</p>
-</footer>
-
-<script>
-  const MONETAG_URL = ["https:", "", "uplcm.com", "4", "12612436"].join("/");
-  const WA_URL = ["https:", "", "wa.me", "923295133647"].join("/");
-  let adTriggered = false;
-
-  function openMonetag() {
-    window.open(MONETAG_URL, "_blank", "noopener,noreferrer");
-  }
-
-  function openWhatsApp() {
-    const msg = encodeURIComponent("Hi Natasha, I visited Tashi AI & SEO Pro and want to discuss Website/SEO services.");
-    window.open(WA_URL + "?text=" + msg, "_blank", "noopener,noreferrer");
-  }
-
-  document.addEventListener("click", function(e) {
-    if (!adTriggered && !e.target.closest(".whatsapp-btn")) {
-      adTriggered = true;
-      openMonetag();
-    }
-  });
-
-  function generateSEO() {
-    const topic = document.getElementById("topicInput").value.trim();
-    const box = document.getElementById("seoResult");
-    if (!topic) { alert("Please enter a topic first!"); return; }
-    box.style.display = "block";
-    box.textContent =
-      "✅ SEO Title: Best " + topic + " Services (2026 Complete Guide)\n\n" +
-      "✅ Meta Description: Looking for trusted " + topic + "? Get fast, affordable, and top-rated solutions today. Contact us for a free quote!\n\n" +
-      "✅ Focus Keywords: " + topic + ", best " + topic + " near me, affordable " + topic + ", top " + topic + " services";
-  }
-
-  function generateContent() {
-    const topic = document.getElementById("blogInput").value.trim();
-    const box = document.getElementById("blogResult");
-    if (!topic) { alert("Please enter a topic first!"); return; }
-    box.style.display = "block";
-    box.textContent =
-      "🔥 Viral Hook: Stop wasting money on the wrong " + topic + "—here is what experts actually recommend!\n\n" +
-      "📌 H1: Ultimate Guide to " + topic + "\n" +
-      "📌 H2: Top 5 Mistakes People Make with " + topic + "\n" +
-      "📌 H2: Step-by-Step Checklist to Get Best Results\n" +
-      "📌 CTA: Need professional help? Message us today!";
-  }
-
-  function runAudit() {
-    const site = document.getElementById("siteInput").value.trim();
-    const box = document.getElementById("auditResult");
-    if (!site) { alert("Please enter a website or business name!"); return; }
-    box.style.display = "block";
-    box.textContent =
-      "📊 Quick Audit for: " + site + "\n" +
-      "• Mobile Speed & Core Web Vitals: Needs Optimization\n" +
-      "• Semantic Entity & Schema Markup: Missing Opportunity\n" +
-      "• Google Business Profile & Local Citations: Action Required\n\n" +
-      "👉 Want a full manual SEO audit by Natasha Zia? Click the WhatsApp button below!";
-  }
-
-  if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").catch(() => {});
-  }
-</script>
-
-</body>
-</html>
+  <section class="agency">
