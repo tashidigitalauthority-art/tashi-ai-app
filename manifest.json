@@ -2,19 +2,19 @@
   "id": "/tashi-ai-app/",
   "name": "Tashi AI & SEO Pro",
   "short_name": "Tashi SEO",
-  "start_url": "/tashi-ai-app/index.html",
+  "start_url": "/tashi-ai-app/",
   "scope": "/tashi-ai-app/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
-  "theme_color": "#1e3a8a",
-  "description": "Free All-in-One AI & SEO Assistant by Natasha Zia (Tashi Digital Authority)",
+  "theme_color": "#2563eb",
+  "description": "Free All-in-One AI & SEO Tools App by Natasha Zia",
   "icons": [
     {
-      "src": "icon.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
   ]
 }
