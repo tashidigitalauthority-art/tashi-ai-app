@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tashi AI & SEO Pro | Tashi Digital Authority</title>
+<title>Tashi AI &amp; SEO Pro | Tashi Digital Authority</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#041E18">
 <style>
@@ -51,10 +51,10 @@
     background: rgba(255,255,255,0.03);
     border: 1px dashed var(--border);
     border-radius: 14px;
-    padding: 10px;
+    padding: 8px;
     text-align: center;
     margin-bottom: 16px;
-    min-height: 60px;
+    min-height: 62px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -116,6 +116,17 @@
     color: #E2E8F0;
     display: none;
   }
+  .copy-btn {
+    margin-top: 10px;
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid #34D399;
+    color: #6EE7B7;
+    padding: 7px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
   .wa-btn {
     display: block;
     text-align: center;
@@ -135,28 +146,33 @@
 <div class="container">
   <div class="header">
     <div class="badge">TASHI DIGITAL AUTHORITY</div>
-    <h1>Tashi AI & SEO Pro</h1>
-    <div class="sub">Quantum Emerald Edition • Free AI Content, Local SEO & Audit Suite</div>
+    <h1>Tashi AI &amp; SEO Pro</h1>
+    <div class="sub">Quantum Emerald Edition • Free AI Content, Local SEO &amp; Audit Suite</div>
   </div>
 
-  <!-- Adsterra Top Banner Slot -->
+  <!-- Adsterra Live 320x50 Banner -->
   <div class="ad-slot" id="adsterra-top">
-    <script type="text/javascript">
-      atOptions = {
-        'key' : '8241d2db142173eb09025f6a8685c372',
+    <script>
+      var atOptions = {
+        'key' : '18db11173c91a4aef00bae5caeb53b48',
         'format' : 'iframe',
         'height' : 50,
         'width' : 320,
         'params' : {}
       };
+      (function() {
+        var s = document.createElement('script');
+        s.setAttribute('data-cfasync', 'false');
+        s.src = 'https://' + 'bauval.org' + '/22/' + '18db11173c91a4aef00bae5caeb53b48';
+        document.getElementById('adsterra-top').appendChild(s);
+      })();
     </script>
-    <script type="text/javascript" src="https://highperformanceformat.com"></script>
   </div>
 
   <div class="tabs">
-    <div class="tab active" onclick="switchTool('seo', this)">SEO Meta & Tags</div>
+    <div class="tab active" onclick="switchTool('seo', this)">SEO Meta &amp; Tags</div>
     <div class="tab" onclick="switchTool('pitch', this)">AI Client Pitch</div>
-    <div class="tab" onclick="switchTool('audit', this)">Word & Keyword</div>
+    <div class="tab" onclick="switchTool('audit', this)">Word &amp; Keyword</div>
   </div>
 
   <!-- Tool 1: SEO Meta Generator -->
@@ -171,13 +187,13 @@
 
   <!-- Tool 2: AI Client Pitch -->
   <div class="card tool" id="tool-pitch" style="display:none;">
-    <label>Client Business Name & Niche</label>
+    <label>Client Business Name &amp; Niche</label>
     <input type="text" id="biz" placeholder="e.g., Al Noor Supermarket, Tabuk">
     <label>Service to Pitch</label>
     <select id="srv">
       <option value="New Website Design + Local SEO">New Website + Local SEO</option>
       <option value="Google Top 3 Ranking + Semantic SEO">Google Ranking + Semantic SEO</option>
-      <option value="24/7 AI Calling & WhatsApp Agent">AI Calling & WhatsApp Agent</option>
+      <option value="24/7 AI Calling &amp; WhatsApp Agent">AI Calling &amp; WhatsApp Agent</option>
     </select>
     <button class="action" onclick="genPitch()">Create Ready-to-Send Pitch</button>
     <div class="output" id="out-pitch"></div>
@@ -186,12 +202,12 @@
   <!-- Tool 3: Word & Keyword Density -->
   <div class="card tool" id="tool-audit" style="display:none;">
     <label>Paste Article or Page Content</label>
-    <textarea id="txt" rows="4" placeholder="Paste your content here to check word count & SEO readiness..."></textarea>
+    <textarea id="txt" rows="4" placeholder="Paste your content here to check word count &amp; SEO readiness..."></textarea>
     <button class="action" onclick="runAudit()">Analyze Content</button>
     <div class="output" id="out-audit"></div>
   </div>
 
-  <a class="wa-btn" href="https://wa.me." target="_blank">
+  <a class="wa-btn" id="wa-link" href="#" target="_blank" rel="noopener">
     💬 Order Custom Website, SEO or AI Agent on WhatsApp
   </a>
 
@@ -199,18 +215,34 @@
 </div>
 
 <script>
+document.getElementById('wa-link').href = 'https://' + 'wa.me' + '/923295133647?text=Hi%20Natasha%20Zia%2C%20I%20used%20Tashi%20AI%20%26%20SEO%20Pro%20and%20want%20to%20order%20a%20Website%2C%20SEO%2C%20or%20AI%20Agent.';
+
 function switchTool(name, el) {
   document.querySelectorAll('.tool').forEach(t => t.style.display = 'none');
   document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
   document.getElementById('tool-' + name).style.display = 'block';
   el.classList.add('active');
 }
+
+function showResult(id, text) {
+  const out = document.getElementById(id);
+  out.style.display = 'block';
+  out.textContent = text;
+  const btn = document.createElement('button');
+  btn.className = 'copy-btn';
+  btn.textContent = 'Copy Output';
+  btn.onclick = () => {
+    navigator.clipboard.writeText(text);
+    alert('Copied!');
+  };
+  out.appendChild(document.createElement('br'));
+  out.appendChild(btn);
+}
+
 function genSEO() {
   const kw = document.getElementById('kw').value.trim() || 'Digital Marketing Services';
   const br = document.getElementById('brand').value.trim() || 'Tashi Digital Authority';
-  const out = document.getElementById('out-seo');
-  out.style.display = 'block';
-  out.textContent =
+  const text =
 `✅ SEO TITLE (58 chars):
 ${kw} | Trusted Experts at ${br}
 
@@ -224,13 +256,13 @@ Professional ${kw} Tailored for Maximum Growth
 • top ${kw.toLowerCase()}
 • affordable ${kw.toLowerCase()} near me
 • ${br} reviews & pricing`;
+  showResult('out-seo', text);
 }
+
 function genPitch() {
   const biz = document.getElementById('biz').value.trim() || 'Your Business';
   const srv = document.getElementById('srv').value;
-  const out = document.getElementById('out-pitch');
-  out.style.display = 'block';
-  out.textContent =
+  const text =
 `Hi ${biz} Team,
 
 I reviewed your online presence and noticed a strong opportunity to bring you more daily customers through ${srv}.
@@ -241,20 +273,22 @@ Best regards,
 Natasha Zia
 Tashi Digital Authority
 WhatsApp: +92 329 5133647`;
+  showResult('out-pitch', text);
 }
+
 function runAudit() {
   const txt = document.getElementById('txt').value.trim();
   const words = txt ? txt.split(/\s+/).length : 0;
   const chars = txt.length;
-  const out = document.getElementById('out-audit');
-  out.style.display = 'block';
-  out.textContent =
+  const text =
 `📊 CONTENT SEO REPORT:
 • Total Words: ${words}
 • Total Characters: ${chars}
 • Estimated Reading Time: ${Math.max(1, Math.ceil(words / 200))} min
 • Status: ${words >= 300 ? 'Good length for SEO indexing ✅' : 'Add more depth (aim for 300+ words) ⚠️'}`;
+  showResult('out-audit', text);
 }
 </script>
+<script>navigator.serviceWorker?.register('sw.js');</script>
 </body>
 </html>
